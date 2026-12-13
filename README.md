@@ -1,6 +1,3 @@
-
-<div align="center">
-
 # Hey, I'm Sudhanshu Rajput 👋
 
 ### Developer | AI & Machine Learning Enthusiast | Creative Technologist
@@ -9,19 +6,17 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajputsudhanshu027)
 
-</div>
-
 ---
 
 ### 👨‍💻 About Me
 
-- 🎓 Student passionate about software development and technology
-- 🔭 Exploring **AI, Machine Learning, Full Stack Development and Design**
-- ☕ Working with **Java, Spring and Spring Boot**
-- 🧠 Interested in building intelligent, practical applications
-- 🎨 Passionate about branding, visual design and motion graphics
-- 🚀 Working on forecasting, web applications and creative projects
-- 💡 Always learning, experimenting and building
+- 🎓 Student passionate about software engineering and emerging technologies.
+- 🔭 Exploring **Artificial Intelligence, Machine Learning, and Full Stack Development**.
+- ☕ Developing backend applications with **Java, Spring, and Spring Boot**.
+- 🧠 Interested in intelligent systems, automation, and practical applications.
+- 🎨 Exploring branding, UI/UX, visual design, and motion graphics.
+- 🚀 Building projects across software development, forecasting, and creative design.
+- 💡 Constantly learning, experimenting, and improving.
 
 ### 🛠️ Preferred Stack
 
@@ -37,17 +32,17 @@
 
 #### Backend Development
 
-[![Backend](https://skillicons.dev/icons?i=java,spring,nodejs,fastapi)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=spring,nodejs,fastapi)](https://skillicons.dev)
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
 #### Artificial Intelligence & Machine Learning
 
-[![AI](https://skillicons.dev/icons?i=python,tensorflow)](https://skillicons.dev)
+[![AI](https://skillicons.dev/icons?i=tensorflow,pytorch)](https://skillicons.dev)
 
 #### Database, DevOps & Version Control
 
-[![Tools](https://skillicons.dev/icons?i=postgres,docker,git,github)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=postgres,mysql,docker,git,github)](https://skillicons.dev)
 
 #### Creative Design & Adobe Creative Cloud
 
@@ -69,10 +64,11 @@
 
 ### 🚀 Featured Projects
 
-- [AQL Forecast](https://github.com/rajputsudhanshu027/aql-forecast) — Forecasting project
-- [Retail Demand Forecasting](https://github.com/rajputsudhanshu027/Retail-Demand-Forecasting-) — Python-based demand forecasting
-- [Nuvra Brand Design](https://github.com/rajputsudhanshu027/Nuvra-Brand-Design-) — Branding and creative design
-- [MockTaste](https://github.com/rajputsudhanshu027/MockTaste) — JavaScript project
+- [AQL Forecast](https://github.com/rajputsudhanshu027/aql-forecast) — Forecasting project.
+- [Retail Demand Forecasting](https://github.com/rajputsudhanshu027/Retail-Demand-Forecasting-) — Python-based demand forecasting.
+- [Nuvra Brand Design](https://github.com/rajputsudhanshu027/Nuvra-Brand-Design-) — Branding and creative design.
+- [MockTaste](https://github.com/rajputsudhanshu027/MockTaste) — JavaScript project.
+- [Spring Boot Learning](https://github.com/rajputsudhanshu027/SpringBootLearning) — Hands-on Java and Spring Boot learning.
 
 ---
 
@@ -80,6 +76,6 @@
 
 *Where technology meets creativity.*
 
-**Learning. Building. Improving.**
+**Learning. Building. Improving.** 🚀
 
 </div>
