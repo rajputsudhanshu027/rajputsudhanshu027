@@ -46,7 +46,7 @@ public class Sudhanshu {
 
 ## 🚀 Featured Projects
 
-| Project | What it is |
+| Project | What it is: |
 |---|---|
 | 📈 [**AQL Forecast**](https://github.com/rajputsudhanshu027/aql-forecast) | Forecasting project |
 | 🛒 [**Retail Demand Forecasting**](https://github.com/rajputsudhanshu027/Retail-Demand-Forecasting-) | Python-based demand forecasting |
