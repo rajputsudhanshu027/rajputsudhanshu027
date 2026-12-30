@@ -20,7 +20,7 @@ public class Sudhanshu {
     String role = "Student & Developer";
     String[] exploring = { "AI", "Machine Learning", "Full Stack" };
     String[] backend   = { "Java", "Spring", "Spring Boot" , "FastAPI"};
-    String[] creative  = { "Branding", "UI/UX", "Visual Design", "Motion" };
+    String[] creative  = { "Branding", "UI/UX", "Visual Design", "Motion Design" };
     String[] building  = { "Software", "Forecasting", "Creative Design" };
 
     String motto() {
