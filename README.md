@@ -52,7 +52,7 @@ public class Sudhanshu {
 | 🛒 [**Retail Demand Forecasting**](https://github.com/rajputsudhanshu027/Retail-Demand-Forecasting-) | Python-based demand forecasting |
 | 🎨 [**Nuvra Brand Design**](https://github.com/rajputsudhanshu027/Nuvra-Brand-Design-) | Branding and creative design |
 | 🍽️ [**MockTaste**](https://github.com/rajputsudhanshu027/MockTaste) | JavaScript project |
-| 🌱 [**Spring Boot Learning**](https://github.com/rajputsudhanshu027/SpringBootLearning) | Hands-on Java and Spring Boot learning |
+| 🌱 [**Spring Boot Learning**](https://github.com/rajputsudhanshu027/SpringBootLearning) | Hands-on Java and Spring Boot Learning |
 
 ## 📊 GitHub Activity
 
